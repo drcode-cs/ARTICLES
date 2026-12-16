@@ -24,18 +24,20 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <meta name="google-adsense-account" content="ca-pub-8183191565231571" />
-      </head>
-
-      <body>
+        <meta
+          name="google-adsense-account"
+          content="ca-pub-8183191565231571"
+        />
         <Script
           id="google-adsense"
           async
-          strategy="afterInteractive"
+          strategy="beforeInteractive"
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8183191565231571"
           crossOrigin="anonymous"
         />
+      </head>
 
+      <body>
         <SiteChrome>{children}</SiteChrome>
       </body>
     </html>
