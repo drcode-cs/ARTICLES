@@ -1,0 +1,3 @@
+import type { Metadata } from 'next';import ArticleCard from '@/components/ArticleCard';import {getArticles} from '@/lib/data';
+export const metadata:Metadata={title:'All articles'};
+export default async function Blog(){const articles=await getArticles();return <section className="container page-section"><span className="eyebrow">THE EDUPATH LIBRARY</span><h1 className="page-title">All articles</h1><p className="page-intro">Practical guides on scholarships, technology awareness and study visas.</p><div className="article-grid">{articles.map(a=><ArticleCard key={a.id} article={a}/>)}</div></section>}

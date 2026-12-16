@@ -1,0 +1,1 @@
+export default function Contact(){return <section className="container simple-page"><span className="eyebrow">GET IN TOUCH</span><h1>Contact EduPath</h1><p>For corrections, partnership enquiries or feedback, email <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a>.</p><p>Replace this placeholder email with an address you control before launch.</p></section>}

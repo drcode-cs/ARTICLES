@@ -1,0 +1,4 @@
+import Link from 'next/link';
+import { ArrowUpRight, CalendarDays } from 'lucide-react';
+import type { Article } from '@/lib/supabase';
+export default function ArticleCard({article}:{article:Article}){return <article className="article-card"><Link href={`/blog/${article.slug}`} className="card-image-wrap">{article.cover_image?<img className="card-image" src={article.cover_image} alt=""/>:<div className="image-placeholder">EduPath</div>}<span className="category-pill">{article.category}</span></Link><div className="card-body"><div className="card-date"><CalendarDays size={14}/>{new Date(article.created_at).toLocaleDateString('en',{month:'short',day:'numeric',year:'numeric'})}</div><h3><Link href={`/blog/${article.slug}`}>{article.title}</Link></h3><p>{article.excerpt}</p><Link className="read-link" href={`/blog/${article.slug}`}>Read guide <ArrowUpRight size={16}/></Link></div></article>}
