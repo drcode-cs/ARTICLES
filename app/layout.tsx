@@ -28,6 +28,9 @@ export default function RootLayout({
           name="google-adsense-account"
           content="ca-pub-8183191565231571"
         />
+      </head>
+
+      <body>
         <Script
           id="google-adsense"
           async
@@ -35,9 +38,7 @@ export default function RootLayout({
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8183191565231571"
           crossOrigin="anonymous"
         />
-      </head>
 
-      <body>
         <SiteChrome>{children}</SiteChrome>
       </body>
     </html>
